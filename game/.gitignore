@@ -1,0 +1,4 @@
+.godot/
+bin/*.pdb
+bin/*.exp
+bin/*.lib

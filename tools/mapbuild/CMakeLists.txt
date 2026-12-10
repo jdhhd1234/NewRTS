@@ -1,0 +1,2 @@
+add_executable(realrts_mapbuild main.cpp)
+target_link_libraries(realrts_mapbuild PRIVATE realrts_core)

@@ -1,0 +1,19 @@
+{
+  "map_id": "europe_aeqd",
+  "map_version": 1,
+  "source": {
+    "name": "Natural Earth 1:50m Land",
+    "version": "5.1.2",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson",
+    "source_crs": "EPSG:4326",
+    "license": "Public Domain (naturalearthdata.com)"
+  },
+  "battlefield_crs": "+proj=aeqd +lat_0=50.0 +lon_0=15.0 +R=6371008.8 +units=m",
+  "extent_m": [
+    -3100000.0,
+    -3100000.0,
+    3100000.0,
+    3100000.0
+  ],
+  "ring_count": 208
+}

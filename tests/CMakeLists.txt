@@ -1,0 +1,4 @@
+add_executable(realrts_tests core_tests.cpp)
+target_link_libraries(realrts_tests PRIVATE realrts_core)
+add_executable(realrts_bench bench.cpp)
+target_link_libraries(realrts_bench PRIVATE realrts_core)
