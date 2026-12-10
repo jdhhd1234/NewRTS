@@ -1,0 +1,24 @@
+# Godot editor cache and local exports
+/.godot/
+/game/.godot/
+/game/export_credentials.cfg
+
+# Native build outputs and local dependencies
+/build/
+/cmake-build-*/
+/bin/
+/game/bin/
+/build_gdext.log
+/external/godot-cpp/
+/.vs/
+/CMakeUserPresets.json
+
+# Intermediate map data
+/data/build/
+/data/raw/
+
+# Local settings and Python cache
+/.claude/settings.local.json
+__pycache__/
+*.py[cod]
+/.venv/
